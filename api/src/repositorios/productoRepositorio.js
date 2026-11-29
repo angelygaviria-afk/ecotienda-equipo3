@@ -1,12 +1,3 @@
-// =============================================================
-// productoRepositorio.js: CAPA 3, repositorio de productos
-// QUÉ hace: las consultas SQL a la tabla productos.
-// PARA QUÉ: el SQL vive SOLO aquí; los servicios y las rutas
-// piden los datos llamando estas funciones, sin escribir SQL.
-// Los ? son parámetros: SQLite pone los valores de forma segura
-// (así se evita la inyección de SQL).
-// =============================================================
-
 import bd from "./conexion.js";
 
 const COLUMNAS = "id, nombre, categoria, precio, wattsAntes, wattsDespues, horasDia";

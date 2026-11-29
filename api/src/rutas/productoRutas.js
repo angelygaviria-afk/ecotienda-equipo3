@@ -1,11 +1,3 @@
-// =============================================================
-// productoRutas.js: CAPA 1, rutas de /api/productos
-// QUÉ hace: recibe cada petición HTTP, llama al servicio y responde
-// en JSON con el código de estado correcto:
-//   200 = bien   201 = creado   400 = datos malos   404 = no existe
-// PARA QUÉ: aquí no hay SQL ni cálculos; solo "traducir" entre HTTP y el servicio.
-// =============================================================
-
 import { Router } from "express";
 import * as servicio from "../servicios/productoServicio.js";
 

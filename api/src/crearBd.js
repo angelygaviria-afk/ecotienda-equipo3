@@ -1,10 +1,3 @@
-// =============================================================
-// crearBd.js: crea la base de datos api/datos/tienda.db
-// QUÉ hace: lee datos/tienda.sql y lo ejecuta con SQLite (node:sqlite).
-// PARA QUÉ: el archivo .db no se sube al repositorio; cada integrante
-// lo crea en su computador con: npm run crear-bd
-// =============================================================
-
 import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 

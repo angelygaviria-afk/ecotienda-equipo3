@@ -1,10 +1,3 @@
-// =============================================================
-// servidor.js: el PROGRAMA de la API de Volt Energía (monolito)
-// QUÉ hace: crea la aplicación de Express, le conecta las rutas
-// y la deja escuchando en http://localhost:3001
-// Se prende con: npm run dev (se reinicia sola al guardar cambios)
-// =============================================================
-
 import express from "express";
 import cors from "cors";
 import productoRutas from "./rutas/productoRutas.js";

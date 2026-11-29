@@ -1,12 +1,3 @@
-// =============================================================
-// productoServicio.js: CAPA 2, servicios de productos
-// QUÉ hace: las reglas del negocio de Volt Energía:
-//   - calcula el ahorro de cada equipo (kWh y pesos al mes)
-//   - valida los datos antes de guardarlos
-// PARA QUÉ: las rutas no calculan ni validan, y el repositorio solo
-// guarda; si cambia una regla (por ejemplo la tarifa), se cambia aquí.
-// =============================================================
-
 import * as repositorio from "../repositorios/productoRepositorio.js";
 
 export const TARIFA = 950;     // pesos por kWh: tarifa de referencia

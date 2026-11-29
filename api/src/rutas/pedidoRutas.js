@@ -1,8 +1,3 @@
-// =============================================================
-// pedidoRutas.js: CAPA 1, rutas de /api/pedidos
-// QUÉ hace: guarda un pedido del carrito (POST) y lista los pedidos (GET).
-// =============================================================
-
 import { Router } from "express";
 import * as servicio from "../servicios/pedidoServicio.js";
 

@@ -1,12 +1,3 @@
-// =============================================================
-// pedidoServicio.js: CAPA 2, servicios de pedidos
-// QUÉ hace: valida el pedido que llega del carrito, busca cada
-// producto en la base, calcula el total, el ahorro al mes y en
-// cuántos meses se paga sola la compra, y lo manda a guardar.
-// PARA QUÉ: el precio y el ahorro se calculan con los datos de la
-// base, no con lo que mande el navegador (que se podría alterar).
-// =============================================================
-
 import * as pedidoRepositorio from "../repositorios/pedidoRepositorio.js";
 import * as productoRepositorio from "../repositorios/productoRepositorio.js";
 import { ahorroPesosMes } from "./productoServicio.js";

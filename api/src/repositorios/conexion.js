@@ -1,9 +1,3 @@
-// =============================================================
-// conexion.js: abre la base de datos UNA vez para toda la API
-// QUÉ hace: conecta con api/datos/tienda.db y la comparte.
-// PARA QUÉ: los dos repositorios (productos y pedidos) usan la misma conexión.
-// =============================================================
-
 import { existsSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 

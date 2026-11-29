@@ -1,9 +1,3 @@
-// =============================================================
-// pedidoRepositorio.js: CAPA 3, repositorio de pedidos
-// QUÉ hace: las consultas SQL a las tablas pedidos y detalle_pedido.
-// PARA QUÉ: guardar y leer los pedidos que se confirman desde el carrito.
-// =============================================================
-
 import bd from "./conexion.js";
 
 // Guarda el pedido y sus productos. Se usa una TRANSACCIÓN:
