@@ -1,4 +1,4 @@
-const TARIFA_KWH = 1172.41;
+const TARIFA_KWH = 950;
 
 export function calcularAhorroMes(producto) {
   const wattsAhorrados = Number(producto.wattsAntes) - Number(producto.wattsDespues);
