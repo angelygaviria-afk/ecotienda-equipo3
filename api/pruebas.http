@@ -1,0 +1,83 @@
+
+@api = http://localhost:3001/api
+
+### Lista de productos (200)
+GET {{api}}/productos
+
+### Productos de una categoría (200)
+GET {{api}}/productos?categoria=solar
+
+### Un producto por su id (200)
+GET {{api}}/productos/1
+
+### Error 404: un producto que no existe
+GET {{api}}/productos/999
+
+### Crear un producto (201)
+POST {{api}}/productos
+Content-Type: application/json
+
+{
+  "nombre": "Bombillo LED 7 W",
+  "categoria": "iluminacion",
+  "precio": 7500,
+  "wattsAntes": 40,
+  "wattsDespues": 7,
+  "horasDia": 5
+}
+
+### Error 400: datos inválidos (nombre vacío, categoría que no existe, precio negativo...)
+POST {{api}}/productos
+Content-Type: application/json
+
+{
+  "nombre": "",
+  "categoria": "otra",
+  "precio": -5,
+  "wattsAntes": 10,
+  "wattsDespues": 20,
+  "horasDia": 30
+}
+
+### Modificar el producto 11 (200)
+PUT {{api}}/productos/11
+Content-Type: application/json
+
+{
+  "nombre": "Bombillo LED 7 W (caja x3)",
+  "categoria": "iluminacion",
+  "precio": 19900,
+  "wattsAntes": 40,
+  "wattsDespues": 7,
+  "horasDia": 5
+}
+
+### Borrar el producto 11 (200)
+DELETE {{api}}/productos/11
+
+### Guardar un pedido con productos del carrito (201)
+POST {{api}}/pedidos
+Content-Type: application/json
+
+{
+  "cliente": "Ana Gómez",
+  "productos": [
+    { "id": 1, "cantidad": 2 },
+    { "id": 6 }
+  ]
+}
+
+### Lista de pedidos (200)
+GET {{api}}/pedidos
+
+### Error 400: categoría que no existe en el filtro
+GET {{api}}/productos?categoria=juguetes
+
+### Error 400: pedido sin cliente y sin productos
+POST {{api}}/pedidos
+Content-Type: application/json
+
+{
+  "cliente": "",
+  "productos": []
+}
